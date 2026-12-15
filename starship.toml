@@ -1,0 +1,28 @@
+format = """
+$directory\
+$git_branch\
+$git_status\
+$line_break\
+$character"""
+
+add_newline = false
+
+[directory]
+style = "bold white"
+truncation_length = 3
+truncate_to_repo = true
+format = "[$path]($style) "
+
+[git_branch]
+symbol = " "
+style = "white"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "white"
+format = "[$all_status$ahead_behind]($style) "
+
+[character]
+success_symbol = "[❯](bold white)"
+error_symbol = "[❯](bold white)"
+vimcmd_symbol = "[❮](bold white)"

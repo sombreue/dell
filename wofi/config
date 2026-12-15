@@ -1,0 +1,10 @@
+
+width=520
+height=380
+location=center
+show=drun
+prompt=Pesquisar...
+allow_images=false
+insensitive=true
+hide_scroll=true
+
